@@ -1,0 +1,1 @@
+import {View} from "react-native"; export default function Orb(){return <View style={{width:100,height:100,borderRadius:50,backgroundColor:"#7655e8",borderWidth:8,borderColor:"#bcaaff"}}/>;}

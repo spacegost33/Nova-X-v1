@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "NOVA-X",
+    "slug": "nova-x",
+    "scheme": "novax",
+    "plugins": [
+      "expo-router"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "android": {
+      "package": "com.novax.lifeos"
+    },
+    "ios": {
+      "bundleIdentifier": "com.novax.lifeos"
+    }
+  }
+}

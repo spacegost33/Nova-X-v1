@@ -1,0 +1,16 @@
+{
+  "name": "nova-x",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build:web": "npm run build -w @nova/web",
+    "build:api": "npm run build -w @nova/api",
+    "test": "npm run test -w @nova/api"
+  }
+}
