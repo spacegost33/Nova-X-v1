@@ -19,6 +19,8 @@ model Record {
  title String
  body String @default("")
  done Boolean @default(false)
+ priority String @default("medium")
+ dueDate String?
  createdAt DateTime @default(now())
  @@index([userId,category])
 }

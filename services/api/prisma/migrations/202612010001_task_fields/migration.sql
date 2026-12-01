@@ -1,0 +1,1 @@
+ALTER TABLE "Record" ADD COLUMN "priority" TEXT NOT NULL DEFAULT 'medium', ADD COLUMN "dueDate" TEXT;
