@@ -1,1 +1,3 @@
-import {Stack} from "expo-router"; export default function Layout(){return <Stack screenOptions={{headerShown:false}}/>;}
+import {Stack} from 'expo-router';
+import {SessionProvider} from '../components/session';
+export default function Layout(){return <SessionProvider><Stack screenOptions={{headerShown:false,contentStyle:{backgroundColor:'#080b15'}}}/></SessionProvider>}
